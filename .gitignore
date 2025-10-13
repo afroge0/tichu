@@ -1,0 +1,12 @@
+# Node / Vite
+node_modules/
+.npm-cache/
+dist/
+.DS_Store
+.env
+.env.*
+*.log
+*.local
+.vite/
+
+
